@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>The Baker &amp; Co — French Patisserie · Dubai &amp; Calicut</title>
-  <meta name="description" content="The Baker & Co — artisanal French patisserie in Dubai and Calicut. Order online from our UAE or India store." />
-  <meta name="theme-color" content="#2b1d17" />
+  <title>The Baker &amp; Co — The French Way · Dubai &amp; Calicut</title>
+  <meta name="description" content="The Baker & Co — authentic French patisserie in Dubai and Calicut. Order online from our UAE or India store." />
+  <meta name="theme-color" content="#51342D" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -21,28 +22,31 @@
 
   <!-- Top bar -->
   <header class="top">
-    <a href="./" class="top__mark" aria-label="The Baker & Co home">B<span>&amp;</span>Co</a>
+    <span class="top__tag">Dubai <i></i> Calicut</span>
     <button class="top__link" data-open="about">Our Story</button>
   </header>
 
-  <!-- Centre -->
+  <!-- Centre card: logo always sits on solid brand cream (brand guidelines) -->
   <main class="hero">
-    <p class="hero__eyebrow">French Patisserie · Est. 2019</p>
-    <h1 class="hero__logo"><span class="nw">The Baker</span> <span class="nw"><span class="amp">&amp;</span> Co</span></h1>
-    <p class="hero__cities">Dubai <i></i> Calicut</p>
+    <section class="card">
+      <h1 class="card__logo">
+        <img src="assets/logo.svg" alt="The Baker &amp; Co — The French Way" width="604" height="105" />
+      </h1>
+      <p class="card__intro">Authentic French patisserie, crafted with the finest ingredients.</p>
 
-    <div class="hero__shops">
-      <a class="shop" id="shop-uae" href="#" target="_blank" rel="noopener">
-        <span class="shop__flag">AE</span>
-        <span class="shop__text"><small>Order online</small>Shop UAE</span>
-        <svg class="shop__arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
-      <a class="shop" id="shop-in" href="#" target="_blank" rel="noopener">
-        <span class="shop__flag">IN</span>
-        <span class="shop__text"><small>Order online</small>Shop India</span>
-        <svg class="shop__arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
-    </div>
+      <div class="card__shops">
+        <a class="shop" id="shop-uae" href="#" target="_blank" rel="noopener">
+          <span class="shop__flag">AE</span>
+          <span class="shop__text"><small>Order online</small>Shop UAE</span>
+          <svg class="shop__arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="shop" id="shop-in" href="#" target="_blank" rel="noopener">
+          <span class="shop__flag">IN</span>
+          <span class="shop__text"><small>Order online</small>Shop India</span>
+          <svg class="shop__arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </section>
   </main>
 
   <!-- Bottom icon dock -->
@@ -81,6 +85,7 @@
   <div class="modal" id="modal-about" role="dialog" aria-modal="true" aria-labelledby="about-title" hidden>
     <div class="modal__card modal__card--wide">
       <button class="modal__close" aria-label="Close">&times;</button>
+      <p class="eyebrow">The authentic French pastry maker</p>
       <h2 id="about-title">Welcome to The Baker &amp; Co</h2>
       <p class="about">
         At The Baker &amp; Co, we believe that every bite should be an experience — rich in flavour,
@@ -88,7 +93,7 @@
         the elegance and sophistication of French patisserie to Calicut, delighting guests with
         artisanal creations made using time-honoured techniques and the finest ingredients.
       </p>
-      <p class="about">Today, we welcome you in Calicut and in Mirdif, Dubai.</p>
+      <p class="about about--sign">Today, we welcome you in Calicut and in Mirdif, Dubai.</p>
     </div>
   </div>
 
