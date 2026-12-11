@@ -41,6 +41,13 @@ html {
   scroll-behavior: smooth;
   overflow-x: clip;
   overscroll-behavior: none;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
 }
 
 html,
@@ -48,6 +55,8 @@ body {
   min-height: 100%;
   margin: 0;
   overscroll-behavior: none;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
 body {
