@@ -8,14 +8,21 @@
    ------------------------------------------------------------ */
 @font-face {
   font-family: "Coconat";
-  src: local("Coconat"), local("Coconat-Regular");
+  src: url("fonts/Coconat-Regular.woff2") format("woff2"), local("Coconat"), local("Coconat-Regular");
   font-weight: 400;
   font-display: swap;
 }
 
 @font-face {
   font-family: "Coconat";
-  src: local("Coconat Bold"), local("Coconat-Bold");
+  src: url("fonts/Coconat-Demi.woff2") format("woff2"), local("Coconat Demi"), local("Coconat-Demi");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Coconat";
+  src: url("fonts/Coconat-Bold.woff2") format("woff2"), local("Coconat Bold"), local("Coconat-Bold");
   font-weight: 700;
   font-display: swap;
 }
@@ -27,7 +34,7 @@
   --tan: #B89168;
   --caramel: #845532;
   --serif: "Coconat", "Cormorant Garamond", "Times New Roman", serif;
-  --sans: "Jost", "Avenir Next", "Helvetica Neue", sans-serif;
+  --sans: "Coconat", "Jost", "Avenir Next", "Helvetica Neue", sans-serif;
   --pattern: url("assets/pattern.svg");
 }
 
