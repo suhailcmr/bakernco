@@ -3,10 +3,13 @@
    ============================================================ */
 const CONFIG = {
   // TODO: replace with the real e-commerce store URLs
-  shopUAE: "https://uae.thebakerandco.com",
-  shopIndia: "https://in.thebakerandco.com",
+  shopUAE: "https://thebakerandco.ae",
+  shopIndia: "https://thebakerandco.in",
 
-  whatsapp: "971504203525", // 050 420 3525 (UAE), international format, no "+"
+  whatsapp: [
+    { name: "+971 50 420 3525", label: "United Arab Emirates", url: "https://wa.me/971504203525" },
+    { name: "+91 75609 00800", label: "India", url: "https://wa.me/917560900800" },
+  ],
   email: "Hello@thebakerandco.com",
 
   instagram: [
@@ -33,22 +36,38 @@ const renderList = (el, items) => {
     .join("");
 };
 
-document.getElementById("shop-uae").href = CONFIG.shopUAE;
-document.getElementById("shop-in").href = CONFIG.shopIndia;
-document.getElementById("dock-whatsapp").href = `https://wa.me/${CONFIG.whatsapp}`;
+document.querySelectorAll('[data-shop="uae"]').forEach((el) => (el.href = CONFIG.shopUAE));
+document.querySelectorAll('[data-shop="in"]').forEach((el) => (el.href = CONFIG.shopIndia));
 document.getElementById("dock-mail").href = `mailto:${CONFIG.email}`;
+renderList(document.getElementById("whatsapp-list"), CONFIG.whatsapp);
 renderList(document.getElementById("locations-list"), CONFIG.locations);
 renderList(document.getElementById("instagram-list"), CONFIG.instagram);
 
-/* ---------- Background slideshow ---------- */
-const slides = document.querySelectorAll(".bg__slide");
-let current = 0;
-if (slides.length > 1 && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  setInterval(() => {
-    slides[current].classList.remove("is-active");
-    current = (current + 1) % slides.length;
-    slides[current].classList.add("is-active");
-  }, 7000);
+/* ---------- Background video ---------- */
+const bgVideo = document.getElementById("bgVideo");
+if (bgVideo) {
+  bgVideo.play().catch(() => { });
+}
+
+/* ---------- Scroll reveal for About Us ---------- */
+const aboutSection = document.getElementById("about");
+if (aboutSection) {
+  if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            aboutSection.classList.add("is-visible");
+            observer.disconnect();
+          }
+        });
+      },
+      { threshold: 0.15 }
+    );
+    observer.observe(aboutSection);
+  } else {
+    aboutSection.classList.add("is-visible");
+  }
 }
 
 /* ---------- Modals ---------- */
