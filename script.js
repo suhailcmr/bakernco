@@ -46,28 +46,14 @@ renderList(document.getElementById("instagram-list"), CONFIG.instagram);
 /* ---------- Background video ---------- */
 const bgVideo = document.getElementById("bgVideo");
 if (bgVideo) {
+  const slowDown = () => {
+    bgVideo.defaultPlaybackRate = 0.50;
+    bgVideo.playbackRate = 0.50;
+  };
+  slowDown();
+  bgVideo.addEventListener("loadedmetadata", slowDown);
+  bgVideo.addEventListener("play", slowDown);
   bgVideo.play().catch(() => { });
-}
-
-/* ---------- Scroll reveal for About Us ---------- */
-const aboutSection = document.getElementById("about");
-if (aboutSection) {
-  if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            aboutSection.classList.add("is-visible");
-            observer.disconnect();
-          }
-        });
-      },
-      { threshold: 0.15 }
-    );
-    observer.observe(aboutSection);
-  } else {
-    aboutSection.classList.add("is-visible");
-  }
 }
 
 /* ---------- Modals ---------- */

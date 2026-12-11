@@ -20,8 +20,7 @@
 <body>
   <!-- Full-bleed background video -->
   <div class="bg" aria-hidden="true">
-    <video class="bg__video" id="bgVideo" autoplay loop muted playsinline preload="auto"
-      poster="assets/store-counter.jpg">
+    <video class="bg__video" id="bgVideo" autoplay loop muted playsinline preload="auto">
       <source src="b%20and%20c%20web2.mp4" type="video/mp4" />
     </video>
     <div class="bg__shade"></div>
@@ -32,41 +31,11 @@
     <a class="top__logo" href="#">
       <img src="assets/logo.svg" alt="The Baker &amp; Co — The French Way" width="604" height="105" />
     </a>
-    <a class="top__link" href="#about">Our Story</a>
   </header>
 
-  <!-- Full-viewport video hero -->
+  <!-- Single-frame hero -->
   <main class="hero">
-    <div class="hero__shops">
-      <a class="shop" data-shop="uae" href="#" target="_blank" rel="noopener">
-        <span class="shop__flag">AE</span>
-        <span class="shop__text"><small>Order online</small>Shop UAE</span>
-        <svg class="shop__arrow" viewBox="0 0 24 24">
-          <path d="M5 12h14M13 6l6 6-6 6" />
-        </svg>
-      </a>
-      <a class="shop" data-shop="in" href="#" target="_blank" rel="noopener">
-        <span class="shop__flag">IN</span>
-        <span class="shop__text"><small>Order online</small>Shop India</span>
-        <svg class="shop__arrow" viewBox="0 0 24 24">
-          <path d="M5 12h14M13 6l6 6-6 6" />
-        </svg>
-      </a>
-    </div>
-    <a class="scroll-cue" href="#about" aria-label="Scroll to About Us">
-      <span>Scroll</span>
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M6 9l6 6 6-6" />
-      </svg>
-    </a>
-  </main>
-
-  <!-- About Us section revealed on scroll -->
-  <section class="about-section" id="about" aria-labelledby="about-title">
-    <div class="about-story">
-      <h2 class="about-story__logo" id="about-title">
-        <img src="assets/logo.svg" alt="The Baker &amp; Co — The French Way" width="604" height="105" />
-      </h2>
+    <div class="about-story" id="about">
       <p class="about">
         Born in 2019 in a small home kitchen,<br />
         where a passion for artisanal French pastry<br />
@@ -89,7 +58,24 @@
         Co-Founder &amp; Pastry Chef
       </p>
     </div>
-  </section>
+
+    <div class="hero__shops">
+      <a class="shop" data-shop="uae" href="#" target="_blank" rel="noopener">
+        <span class="shop__flag">AE</span>
+        <span class="shop__text"><small>Order online</small>Shop UAE</span>
+        <svg class="shop__arrow" viewBox="0 0 24 24">
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
+      </a>
+      <a class="shop" data-shop="in" href="#" target="_blank" rel="noopener">
+        <span class="shop__flag">IN</span>
+        <span class="shop__text"><small>Order online</small>Shop India</span>
+        <svg class="shop__arrow" viewBox="0 0 24 24">
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
+      </a>
+    </div>
+  </main>
 
   <!-- Bottom icon dock -->
   <nav class="dock" aria-label="Contact and links">
